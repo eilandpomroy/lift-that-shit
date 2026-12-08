@@ -62,11 +62,16 @@
 
   async function load() {
     try {
-      const [sum, board] = await Promise.all([fetchCsv(cfg.summaryRange), fetchCsv(cfg.boardRange)]);
+      // Google drops text from a column it reads as numbers, so the two text
+      // cells (object name and week start) are fetched on their own.
+      const [sum, board, objCell, weekCell] = await Promise.all([
+        fetchCsv(cfg.summaryRange), fetchCsv(cfg.boardRange), fetchCsv(cfg.objectCell), fetchCsv(cfg.weekStartCell),
+      ]);
       const v = sum.map(r => r[1]);
+      const one = rows => ((rows[0] || [])[0] || "").trim();
       const summary = {
-        life: num(v[0]), week: num(v[1]), object: v[2] || "???", weight: num(v[3]),
-        onObject: num(v[4]), pct: num(v[5]), toGo: num(v[6]), weekStart: v[7] || "", lifted: num(v[8]),
+        life: num(v[0]), week: num(v[1]), object: one(objCell) || "???", weight: num(v[3]),
+        onObject: num(v[4]), pct: num(v[5]), toGo: num(v[6]), weekStart: one(weekCell), lifted: num(v[8]),
       };
       const players = board
         .filter(r => r[0] && r[0].trim())
