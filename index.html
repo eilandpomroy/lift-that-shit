@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lift That Shit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>LIFT THAT SHIT</h1>
+    <p class="sub" id="week-label">LOADING...</p>
+  </header>
+
+  <div id="demo-banner" class="banner" hidden>DEMO DATA: the live sheet could not be reached, so these numbers are made up.</div>
+
+  <main>
+    <section class="panel scene-panel">
+      <canvas id="scene" width="240" height="120" aria-label="The group lifting the current object"></canvas>
+      <div class="hud">
+        <div class="hud-row">
+          <span id="object-name">???</span>
+          <span id="object-pct">0%</span>
+        </div>
+        <div class="bar"><div class="bar-fill" id="bar-fill"></div><div class="bar-shares" id="bar-shares"></div></div>
+        <div class="hud-row small">
+          <span id="object-tons">0 / 0 TONS</span>
+          <span id="object-togo">0 TONS TO GO</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel stats">
+      <div class="stat"><div class="label">GROUP ALL-TIME</div><div class="value" id="stat-life">0</div><div class="unit">TONS</div></div>
+      <div class="stat"><div class="label">THIS WEEK</div><div class="value" id="stat-week">0</div><div class="unit">TONS</div></div>
+      <div class="stat"><div class="label">OBJECTS LIFTED</div><div class="value" id="stat-objects">0</div><div class="unit">SO FAR</div></div>
+    </section>
+
+    <section class="panel">
+      <div class="tabs">
+        <button class="tab active" data-sort="week">THIS WEEK</button>
+        <button class="tab" data-sort="life">ALL TIME</button>
+      </div>
+      <ol class="board" id="board"></ol>
+    </section>
+
+    <section class="panel">
+      <h2>WEEKLY VIDEOS</h2>
+      <p class="muted">The first recap video drops after week 1 closes. Past weeks will be listed here.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a id="log-link" href="#" target="_blank" rel="noopener">LOG A WORKOUT</a>
+    <span class="muted" id="updated"></span>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
