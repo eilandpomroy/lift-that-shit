@@ -100,7 +100,7 @@
 
   const SKIN = ["#f1c27d", "#e0ac69", "#c68642", "#8d5524", "#ffdbac"];
   const HAIR = ["#2b1b0e", "#6b3e1f", "#d9a441", "#1a1a1a", "#b0362b"];
-  const SHIRT = ["#ff4f5e", "#4fb3ff", "#4fe07a", "#c77dff", "#ff9f1c", "#2ec4b6", "#ffd23f"];
+  const SHIRT = ["#ff4f5e", "#4fb3ff", "#4fe07a", "#c77dff", "#ff9f1c", "#2ec4b6", "#ffd23f", "#ff7eb6", "#8ac926", "#f15bb5", "#00bbf9", "#e9c46a"];
 
   // Rank index (0 Couch Goblin ... 5 Atlas) changes the outfit.
   const RANKS = ["Couch Goblin", "Gym Rat", "Iron Peasant", "Plate Knight", "Titan", "Atlas"];

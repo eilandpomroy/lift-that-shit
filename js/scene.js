@@ -93,7 +93,8 @@
 
     const crew = players.length ? players : [{ name: "?", rank: "Couch Goblin" }];
     const lift = Math.max(0, Math.min(1, pct || 0));
-    const crewW = crew.length * 20;
+    const gap = crew.length > 8 ? 18 : 20;
+    const crewW = crew.length * gap;
     const startX = Math.round(W / 2 - crewW / 2);
     const handsY = GROUND - 16;
     const objBottom = handsY - Math.round(lift * 28) - (Math.floor(t / 350) % 2);
@@ -105,13 +106,13 @@
 
     // Ropes from each lifter's bar up to the object, so the gap reads as hoisting.
     crew.forEach((p, i) => {
-      const rx = startX + i * 20 + 9;
+      const rx = startX + i * gap + 9;
       if (Math.abs(rx - W / 2) <= 24) rect(ctx, "#c9a66b", rx, objBottom - 4, 1, handsY - objBottom + 5);
     });
     pickObject(objectName)(ctx, W / 2, objBottom);
 
     crew.forEach((p, i) => {
-      window.LTS_SPRITES.drawCharacter(ctx, { name: p.name, rankName: p.rank, slot: p.slot, mood: "lift", t: t + i * 120, x: startX + i * 20 + 2, y: handsY, px: 1 });
+      window.LTS_SPRITES.drawCharacter(ctx, { name: p.name, rankName: p.rank, slot: p.slot, mood: "lift", t: t + i * 120, x: startX + i * gap + 1, y: handsY, px: 1 });
     });
 
     if (lift >= 1) {

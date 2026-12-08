@@ -11,6 +11,13 @@
       { slot: 2, name: "Jo", life: 9.4, week: 2.8, sessions: 2, rank: "Couch Goblin" },
       { slot: 3, name: "Alex", life: 5.0, week: 1.5, sessions: 1, rank: "Couch Goblin" },
       { slot: 4, name: "Riley", life: 2.0, week: 0, sessions: 0, rank: "Couch Goblin" },
+      { slot: 5, name: "Casey", life: 8.1, week: 2.2, sessions: 2, rank: "Couch Goblin" },
+      { slot: 6, name: "Morgan", life: 6.3, week: 1.9, sessions: 2, rank: "Couch Goblin" },
+      { slot: 7, name: "Taylor", life: 4.4, week: 1.2, sessions: 1, rank: "Couch Goblin" },
+      { slot: 8, name: "Jordan", life: 3.9, week: 0.9, sessions: 1, rank: "Couch Goblin" },
+      { slot: 9, name: "Drew", life: 3.0, week: 0.6, sessions: 1, rank: "Couch Goblin" },
+      { slot: 10, name: "Quinn", life: 1.2, week: 0.3, sessions: 1, rank: "Couch Goblin" },
+      { slot: 11, name: "Avery", life: 0.5, week: 0, sessions: 0, rank: "Couch Goblin" },
     ],
   };
 

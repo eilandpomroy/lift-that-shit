@@ -4,6 +4,6 @@ window.LTS_CONFIG = {
   sheetId: "16v0hagz773nAJEoAv6y7GFC9_ktRQLz_Oj63kujpR64",
   groupTab: "Group",
   summaryRange: "A4:B12",   // the group totals block
-  boardRange: "A16:H20",    // one row per player on the leaderboard
+  boardRange: "A16:H27",    // one row per player on the leaderboard (12 players)
   refreshMinutes: 5
 };
